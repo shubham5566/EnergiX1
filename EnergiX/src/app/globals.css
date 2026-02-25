@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+button.MuiButton-root,
+.MuiButton-root {
+  text-transform: none !important;
+}

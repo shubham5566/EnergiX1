@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+dist
+build
+Dockerfile
+docker-compose.yml
+*.log
+.env
+
+.next/cache
+.next/static
